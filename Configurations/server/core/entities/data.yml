@@ -1,0 +1,7 @@
+id: e6a8d63b-39a5-4ec6-a5fe-b829e0890e12
+name: ServiceData
+type: data
+description: Example of a data object
+children:
+- id: 1fbf0d3d-1d13-4a58-a630-cb11afe3e93a
+  type: entity

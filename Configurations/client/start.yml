@@ -1,0 +1,8 @@
+id: 43ba8501-fe7c-4f4f-8e65-3e40c2991cbe
+name: start
+type: state
+description: Example of a Start state for the scenario
+start: true
+transitions:
+- target: 729afb5f-fba9-50ac-a9a8-af0b5a587430
+  name: browse

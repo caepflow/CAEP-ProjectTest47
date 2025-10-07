@@ -1,0 +1,5 @@
+id: b2109196-d24b-4a80-9316-5094359ca3a3
+name: browse
+type: state
+description: Example of a Browse state for the scenario
+transitions: []
